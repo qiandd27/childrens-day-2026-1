@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>🌸 致我亲爱的小朋友</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700&family=Noto+Serif+SC:wght@300;400;600;700&family=Ma+Shan+Zheng&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f5ede4;--p:#fef9f3;--g:#c4a060;--r:#c97b84;--rd:#a85864;--k:#3d2a1a;--k2:#6b5540;--k3:#9b8a75}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Noto Serif SC',serif;background:var(--bg);color:var(--k);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+#cover{position:fixed;inset:0;z-index:99999;background:radial-gradient(ellipse at 50% 45%,#f7f2ea 0%,#ebe0ce 55%,#ddd0b8 100%);display:flex;align-items:center;justify-content:center;flex-direction:column;cursor:pointer}
+#cover .ci{font-size:80px;margin-bottom:24px;animation:cf 2.5s ease-in-out infinite}
+#cover .ct{font-family:'Playfair Display','Noto Serif SC',serif;font-size:clamp(24px,4vw,36px);font-weight:700;color:#5c4b3c;letter-spacing:4px}
+#cover .cs{font-size:13px;color:#b0a090;letter-spacing:8px;margin-top:16px;animation:cp 2s ease-in-out infinite}
+@keyframes cf{0%,100%{transform:translateY(0)}50%{transform:translateY(-16px)}}
+@keyframes cp{0%,100%{opacity:.15}50%{opacity:.8}}
+#scene{position:relative;max-width:960px;margin:0 auto;padding:0 6px;z-index:1;visibility:hidden}
+#scene.on{visibility:visible}
+#mu{position:fixed;bottom:24px;left:24px;z-index:200;width:48px;height:48px;border-radius:50%;background:rgba(255,255,255,.72);border:1px solid rgba(0,0,0,.04);cursor:pointer;font-size:19px;box-shadow:0 3px 16px rgba(61,42,26,.06);display:flex;align-items:center;justify-content:center;transition:all .3s}
+#mu:hover{transform:scale(1.14)}#mu.off{opacity:.32}
+#mu.on::after{content:'';position:absolute;inset:-5px;border-radius:50%;border:2px solid var(--r);animation:mw 1s ease-out infinite}
+@keyframes mw{0%{transform:scale(1);opacity:.4}100%{transform:scale(1.6);opacity:0}}
+.s{padding:42px 20px;display:flex;justify-content:center}.mw{max-width:780px;width:100%}
+h2{font-family:'Playfair Display','Noto Serif SC',serif;font-size:clamp(22px,3.5vw,28px);font-weight:700;line-height:1.25;margin-bottom:6px}h2 em{font-style:italic;color:var(--r)}
+.lb{font-size:9px;letter-spacing:6px;color:var(--r);margin-bottom:8px}.sb{font-size:11px;color:var(--k2);margin-bottom:14px;line-height:1.7}
+.or{text-align:center;font-size:9px;color:var(--g);letter-spacing:5px;margin:22px 0;opacity:.2}
+.hl{background:linear-gradient(180deg,transparent 50%,rgba(201,123,132,.1) 50%);padding:0 3px}
+[rv]{opacity:0;transform:translateY(30px);transition:all .8s cubic-bezier(.22,.61,.36,1)}[rv].in{opacity:1;transform:translateY(0)}
+.fan{display:flex;gap:10px;overflow-x:auto;padding:4px 0 10px;scroll-snap-type:x mandatory}
+.fan .fn{flex:0 0 min(165px,45vw);scroll-snap-align:start;padding:22px 14px;border-radius:14px;background:linear-gradient(160deg,rgba(255,255,255,.48),rgba(255,255,255,.22));box-shadow:0 2px 10px rgba(61,42,26,.015);transition:all .45s cubic-bezier(.22,.61,.36,1);text-align:center}
+.fan .fn:hover{transform:translateY(-6px);box-shadow:0 16px 36px rgba(61,42,26,.06)}
+.fan .fn:nth-child(1){border-top:3px solid var(--r)}.fan .fn:nth-child(2){border-top:3px solid var(--g)}.fan .fn:nth-child(3){border-top:3px solid #8baf95}.fan .fn:nth-child(4){border-top:3px solid #b09cc0}.fan .fn:nth-child(5){border-top:3px solid var(--r)}
+.fan .fn .fi{font-size:36px;display:block;margin-bottom:6px}.fan .fn .ft{font-size:14px;font-weight:600}.fan .fn .fx{font-size:10px;color:var(--k2);line-height:1.65}
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}@media(max-width:700px){.g3{grid-template-columns:1fr}}
+.ill-card{background:linear-gradient(160deg,rgba(255,255,255,.55),rgba(255,255,255,.3));border-radius:14px;padding:26px 20px;box-shadow:0 3px 14px rgba(61,42,26,.02);transition:all .5s cubic-bezier(.22,.61,.36,1);position:relative;overflow:hidden}
+.ill-card:hover{transform:translateY(-6px);box-shadow:0 18px 42px rgba(61,42,26,.08)}
+.ill-card .ic{font-size:38px;margin-bottom:6px;display:block}.ill-card .ct{font-size:17px;font-weight:600;margin-bottom:3px}.ill-card .cx{font-size:10.5px;color:var(--k2);line-height:1.75}
+.r .ic{color:var(--r)}
+.c2{display:grid;grid-template-columns:1fr 1fr;gap:14px}@media(max-width:600px){.c2{grid-template-columns:1fr}}
+.qt{text-align:center;padding:32px 22px;background:linear-gradient(170deg,var(--p),#faf4eb,#f8f0e8);border-radius:14px;box-shadow:0 2px 14px rgba(61,42,26,.015)}
+.qt .qm{font-size:48px;color:var(--r);line-height:.15;margin-bottom:12px;opacity:.12}.qt .qx{font-size:13px;color:var(--k2);line-height:2.2}
+#childLetter{background:var(--p);background-image:repeating-linear-gradient(0deg,transparent,transparent 24px,rgba(180,150,120,.045) 25px);padding:44px 30px;border-radius:4px;box-shadow:0 3px 20px rgba(61,42,26,.02);position:relative;overflow:hidden}
+#childLetter p{font-size:13.5px;line-height:2.2;color:var(--k);padding-left:12px;margin-bottom:8px;text-indent:2em}
+#childLetter .by{text-align:right;font-family:'Ma Shan Zheng',cursive;font-size:17px;color:var(--r);margin-top:10px}
+.strip{display:grid;grid-template-columns:1fr 1fr;gap:14px}@media(max-width:600px){.strip{grid-template-columns:1fr}}
+.msg{background:linear-gradient(160deg,rgba(255,255,255,.5),rgba(255,255,255,.25));border-radius:14px;padding:24px 20px 24px 22px;border-left:5px solid;box-shadow:0 3px 12px rgba(61,42,26,.015);transition:all .5s cubic-bezier(.22,.61,.36,1)}
+.msg:hover{transform:translateY(-6px);box-shadow:0 18px 36px rgba(61,42,26,.05)}
+.msg:nth-child(1){border-left-color:var(--r)}.msg:nth-child(2){border-left-color:var(--g)}.msg:nth-child(3){border-left-color:#8baf95}.msg:nth-child(4){border-left-color:#b09cc0}
+.msg .mt{font-size:15px;font-weight:600;margin-bottom:4px}.msg .mx{font-size:10.5px;color:var(--k2);line-height:1.8}
+@media(max-width:600px){.s{padding:28px 12px}}
+#starZone{position:relative;height:420px;overflow:hidden;border-radius:16px;background:linear-gradient(180deg,rgba(30,20,40,.03),rgba(255,255,255,.05));margin:0 auto;cursor:crosshair;border:1px solid rgba(0,0,0,.02);user-select:none}
+#starZone .star{position:absolute;font-size:24px;cursor:pointer;animation:starFall linear forwards;filter:drop-shadow(0 0 8px rgba(201,123,132,.4));z-index:2}
+#starZone .star:hover{transform:scale(1.5)!important}
+@keyframes starFall{0%{transform:translateY(-40px)rotate(0deg);opacity:1}80%{opacity:1}100%{transform:translateY(440px)rotate(360deg);opacity:.15}}
+#starZone .star-pop{position:absolute;font-size:14px;pointer-events:none;animation:starPop .8s ease-out forwards;z-index:3}
+@keyframes starPop{0%{opacity:1;transform:scale(0)}50%{opacity:1;transform:scale(1.5)}100%{opacity:0;transform:scale(.5)translateY(-40px)}}
+#starZone .star-msg{position:absolute;font-size:12px;color:var(--r);pointer-events:none;animation:starMsg 2s ease-out forwards;white-space:nowrap;font-weight:600;z-index:3}
+@keyframes starMsg{0%{opacity:0;transform:translateY(0)}20%{opacity:1}100%{opacity:0;transform:translateY(-60px)}}
+#starZone .star-score{position:absolute;top:14px;right:18px;font-family:'Playfair Display',serif;font-size:24px;color:var(--r);font-weight:700;z-index:5}
+#starZone .star-hint{position:absolute;top:14px;left:18px;font-size:9px;color:var(--k3);z-index:5}
+#starZone .star-collected{position:absolute;bottom:40px;left:4%;right:4%;display:flex;gap:3px;flex-wrap:wrap;justify-content:center;z-index:4;max-height:44px;overflow-y:auto}
+#starZone .star-collected span{font-size:10px;opacity:.8;animation:cPop .5s cubic-bezier(.34,1.56,.64,1);background:rgba(255,255,255,.45);padding:2px 7px;border-radius:8px;white-space:nowrap}
+#starZone .star-hint-bottom{position:absolute;bottom:12px;left:50%;transform:translateX(-50%);font-size:9px;color:var(--k3);z-index:5;pointer-events:none}
+@media(max-width:600px){#starZone{height:340px}}
+#rewardOverlay{position:fixed;inset:0;z-index:100000;background:rgba(0,0,0,.32);display:none;align-items:center;justify-content:center}
+#rewardOverlay.show{display:flex}
+#rewardCard{background:linear-gradient(160deg,var(--p),#fdf5f0,var(--p));border-radius:20px;padding:38px 28px;max-width:380px;width:90%;text-align:center;box-shadow:0 20px 60px rgba(0,0,0,.15);animation:rIn .6s cubic-bezier(.34,1.56,.64,1)}
+@keyframes rIn{0%{transform:scale(.5)translateY(40px);opacity:0}100%{transform:scale(1)translateY(0);opacity:1}}
+#rewardCard::before{content:'';position:absolute;top:0;left:50%;transform:translateX(-50%);width:50px;height:4px;background:linear-gradient(90deg,var(--r),var(--g));border-radius:0 0 3px 3px}
+#rewardCard .rw-icon{font-size:48px;margin-bottom:12px;animation:rB 1s ease-in-out infinite}
+@keyframes rB{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+#rewardCard .rw-title{font-family:'Playfair Display','Noto Serif SC',serif;font-size:22px;font-weight:700;color:var(--k);margin-bottom:8px}
+#rewardCard .rw-bless{font-size:14px;color:var(--k2);line-height:2;margin-bottom:16px}
+#rewardCard .rw-fortune{display:flex;flex-direction:column;gap:8px;margin-bottom:16px}
+#rewardCard .rw-fortune span{font-size:13px;color:var(--k);padding:8px 14px;background:rgba(201,123,132,.06);border-radius:10px;line-height:1.6}
+#rewardCard .rw-close{padding:10px 30px;border-radius:20px;background:var(--r);color:#fff;border:none;cursor:pointer;font-size:13px;font-family:'Noto Serif SC',serif;transition:all .3s}
+#rewardCard .rw-close:hover{background:var(--rd);transform:scale(1.05)}
+#rewardCard .rw-link{display:block;margin-top:8px;font-size:11px;color:var(--r);text-decoration:underline;cursor:pointer;opacity:.7}
+#dandeOverlay{position:fixed;inset:0;z-index:8000;background:rgba(245,237,228,.82);backdrop-filter:blur(8px);display:none;align-items:center;justify-content:center;cursor:pointer}
+#dandeOverlay.show{display:flex}
+.dande-wish{position:fixed;z-index:8001;pointer-events:none;font-family:'Playfair Display',serif;font-size:clamp(16px,2.8vw,30px);color:var(--r);font-weight:700;text-shadow:0 0 20px rgba(201,123,132,.3);animation:da .6s cubic-bezier(.34,1.56,.64,1) forwards}
+@keyframes da{0%{opacity:0;transform:scale(0)translateY(20px)}100%{opacity:1;transform:scale(1)translateY(0)}}
+.dande-wish.blown{animation:db 3.5s cubic-bezier(.15,.8,.4,1) forwards!important}
+@keyframes db{0%{opacity:1;transform:translate(0,0)rotate(0deg)scale(1.2)}15%{opacity:1;transform:translate(var(--dx),var(--dy))rotate(var(--dr))scale(1)}50%{opacity:.7;transform:translate(var(--dx),var(--dy))rotate(calc(var(--dr)*1.5))scale(.6)}100%{opacity:0;transform:translate(var(--dx),var(--dy))rotate(calc(var(--dr)*3))scale(.08);filter:blur(3px)}}
+.dande-fluff{position:fixed;z-index:8000;pointer-events:none;animation:df 4s cubic-bezier(.1,.9,.3,1) forwards}
+@keyframes df{0%{opacity:.5;transform:translate(0,0)rotate(0deg)scale(1)}30%{opacity:.4;transform:translate(var(--fx),var(--fy))rotate(var(--fr))scale(.7)}70%{opacity:.2;transform:translate(var(--fx),var(--fy))rotate(calc(var(--fr)*2))scale(.3)}100%{opacity:0;transform:translate(var(--fx),var(--fy))rotate(calc(var(--fr)*3.5))scale(0)}}
+.dande-burst{position:fixed;z-index:8002;pointer-events:none;animation:dBu .8s cubic-bezier(.1,.9,.3,1) forwards}
+@keyframes dBu{0%{opacity:.9;transform:translate(0,0)scale(0)}100%{opacity:0;transform:translate(var(--bx),var(--by))scale(1)}}
+.dande-spark{position:fixed;z-index:8002;pointer-events:none;width:3px;height:3px;border-radius:50%;background:#c4a060;animation:dSp 2.5s ease-out forwards;box-shadow:0 0 6px #c4a060}
+@keyframes dSp{0%{opacity:.8;transform:translate(0,0)scale(1)}100%{opacity:0;transform:translate(var(--sx),var(--sy))scale(0)}}
+#dandeBtn{display:block;margin:0 auto;cursor:pointer;text-align:center}
+#dandeBtn svg{filter:drop-shadow(0 4px 16px rgba(0,0,0,.08))}
+.dande-hint{font-size:10px;color:var(--k3);letter-spacing:2px;margin-top:8px;animation:pu 2s ease-in-out infinite}
+@keyframes pu{0%,100%{opacity:.1}50%{opacity:.75}}
+#timeDial{position:relative;padding:10px 0;overflow:hidden}
+#timeDial::before{content:'';position:absolute;left:0;right:0;top:50%;height:2px;transform:translateY(-50%);background:linear-gradient(90deg,transparent,rgba(180,160,196,.15),rgba(196,160,96,.15),rgba(201,123,132,.15),rgba(180,160,196,.15),transparent);pointer-events:none;opacity:.6}
+#timeDial .cosmos-bg{position:absolute;inset:0;pointer-events:none}
+#timeDial .cosmos-bg .cb{position:absolute;border-radius:50%;background:radial-gradient(circle,rgba(201,123,132,.04),transparent);animation:cbFloat 6s ease-in-out infinite}
+#timeDial .cosmos-bg .cb:nth-child(1){width:220px;height:220px;top:0;left:-5%}
+#timeDial .cosmos-bg .cb:nth-child(2){width:160px;height:160px;bottom:0;right:-3%;animation-delay:-2s}
+#timeDial .cosmos-bg .cb:nth-child(3){width:100px;height:100px;top:30%;left:20%;animation-delay:-4s}
+@keyframes cbFloat{0%,100%{transform:translate(0,0)scale(1)}50%{transform:translate(20px,-12px)scale(1.25)}}
+#timeDial .cosmos-bg .st{position:absolute;font-size:7px;opacity:0;animation:stTwinkle 3s ease-in-out infinite}
+@keyframes stTwinkle{0%,100%{opacity:0}50%{opacity:.4}}
+#timeDial .track{position:relative;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;cursor:grab;scrollbar-width:none;-ms-overflow-style:none;padding:20px 0;-webkit-overflow-scrolling:touch}
+#timeDial .track::-webkit-scrollbar{display:none}#timeDial .track:active{cursor:grabbing}
+#timeDial .track-inner{display:flex;gap:28px;align-items:center;padding:0 calc(50vw - 100px)}
+#timeDial .yp{flex:0 0 170px;scroll-snap-align:center;position:relative;cursor:pointer;transition:all .5s cubic-bezier(.34,1.56,.64,1);text-align:center}
+#timeDial .yp:hover{transform:scale(1.06);z-index:5}
+#timeDial .yp.active{transform:scale(1.2);z-index:10}
+#timeDial .yp .orb{width:80px;height:80px;border-radius:50%;margin:0 auto 8px;display:flex;align-items:center;justify-content:center;position:relative;transition:all .5s}
+#timeDial .yp .orb::before{content:'';position:absolute;inset:-12px -18px;border-radius:50%;border:2px solid rgba(255,255,255,.15);transform:rotateX(75deg);transition:all .5s;opacity:.4}
+#timeDial .yp.active .orb::before{inset:-16px -24px;border-width:3px;opacity:.7;border-color:rgba(255,255,255,.3)}
+#timeDial .yp .orb::after{content:'';position:absolute;inset:-8px;border-radius:50%;opacity:.15;transition:all .5s;box-shadow:0 0 30px currentColor}
+#timeDial .yp:hover .orb::after{opacity:.45;inset:-16px}
+#timeDial .yp.active .orb::after{opacity:.7;inset:-22px;animation:oP 1.5s ease-in-out infinite}
+@keyframes oP{0%,100%{transform:scale(1);opacity:.4}50%{transform:scale(1.3);opacity:.75}}
+#timeDial .yp .orb .spark{position:absolute;font-size:7px;animation:spOrb 3s linear infinite;opacity:.5}
+#timeDial .yp.active .orb .spark{opacity:.85;font-size:9px}
+@keyframes spOrb{0%{transform:rotate(0deg)translateX(52px)rotate(0deg)}100%{transform:rotate(360deg)translateX(52px)rotate(-360deg)}}
+#timeDial .yp .orb .y{font-family:'Playfair Display',serif;font-size:19px;font-weight:700;color:#fff;text-shadow:0 2px 8px rgba(0,0,0,.25);position:relative;z-index:1;letter-spacing:1px}
+#timeDial .yp .orb .em{position:absolute;font-size:30px;z-index:0;opacity:.55}
+#timeDial .yp .tagline{font-size:9px;letter-spacing:3px;color:var(--k2);opacity:.55;margin-top:2px}
+#timeDial .yp:hover .tagline,#timeDial .yp.active .tagline{opacity:1;color:var(--r);font-weight:600}
+#timeDial .yp .evt{font-size:8.5px;color:var(--k2);line-height:1.4;opacity:0;transform:translateY(6px);transition:all .5s;max-width:150px;margin:3px auto 0}
+#timeDial .yp.active .evt{opacity:.8;transform:translateY(0)}
+#timeDial .yp .ripple{position:absolute;top:50%;left:50%;width:40px;height:40px;border-radius:50%;border:1px solid rgba(201,123,132,.3);transform:translate(-50%,-50%);pointer-events:none;opacity:0}
+#timeDial .yp.active .ripple{animation:rO 2s ease-out infinite}
+@keyframes rO{0%{opacity:.6;transform:translate(-50%,-50%)scale(.5)}100%{opacity:0;transform:translate(-50%,-50%)scale(3)}}
+#timeDial .shooting{position:absolute;pointer-events:none;z-index:15;font-size:14px;animation:shA 4s linear infinite;opacity:0}
+@keyframes shA{0%{opacity:0;transform:translate(0,0)rotate(-20deg)}5%{opacity:.8}15%{opacity:.2}20%{opacity:0;transform:translate(400px,-120px)rotate(-20deg)}100%{opacity:0}}
+#timeDial .info-panel{text-align:center;padding:10px 16px 12px;min-height:56px;background:rgba(255,255,255,.3);border-radius:16px;margin:10px 8px 0;backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.2)}
+#timeDial .info-panel .ip-year{font-family:'Playfair Display',serif;font-size:28px;font-weight:700;color:var(--r);display:inline-block;margin-right:8px}
+#timeDial .info-panel .ip-tag{display:inline-block;font-size:9px;letter-spacing:3px;color:var(--k2);background:rgba(201,123,132,.08);padding:3px 12px;border-radius:10px;vertical-align:super}
+#timeDial .info-panel .ip-desc{font-size:11.5px;color:var(--k2);line-height:1.7;margin-top:4px}
+#timeDial .hint-line{text-align:center;font-size:8px;color:var(--k3);letter-spacing:2px;padding:6px 0 2px;opacity:.35}
+#timeDial .timeline-progress{height:2px;background:rgba(196,160,96,.08);border-radius:1px;margin:12px 8px 0;position:relative}
+#timeDial .timeline-progress .fill{height:100%;background:linear-gradient(90deg,var(--r),var(--g));border-radius:1px;transition:width .5s}
+#timeDial .timeline-progress .dot{position:absolute;top:-3px;width:8px;height:8px;border-radius:50%;background:var(--r);transform:translateX(-50%);transition:left .5s;box-shadow:0 0 8px var(--r)}
+#timeDial .tp{position:absolute;pointer-events:none;font-size:10px;animation:tpBurst .8s ease-out forwards;z-index:20}
+@keyframes tpBurst{0%{opacity:1;transform:scale(0)translate(0,0)}100%{opacity:0;transform:scale(1)translate(var(--tx),var(--ty))}}
+@media(max-width:600px){#timeDial .track{padding:15px 0}#timeDial .track-inner{padding:0 calc(50vw - 80px);gap:20px}#timeDial .yp{flex:0 0 140px}#timeDial .yp .orb{width:66px;height:66px}#timeDial .yp .orb .y{font-size:16px}#timeDial .yp .orb .em{font-size:24px}#timeDial .yp .orb::before{inset:-10px -14px}#timeDial .info-panel{margin:8px 4px 0}#timeDial .info-panel .ip-year{font-size:22px}}
+.snds{display:flex;justify-content:center;gap:10px;flex-wrap:wrap}
+.snd{display:flex;align-items:center;gap:6px;padding:10px 18px;border-radius:24px;background:rgba(255,255,255,.5);border:1px solid rgba(0,0,0,.04);cursor:pointer;font-size:13px;color:var(--k2);transition:all .3s}
+.snd:hover{background:rgba(255,255,255,.7);transform:translateY(-3px)}.snd .se{font-size:18px}
+.ft-end{text-align:center;padding:40px 0 16px;border-top:1px solid rgba(0,0,0,.015)}
+.ft-end .fe{font-size:24px;margin-bottom:6px;animation:sw 3s ease-in-out infinite}
+.ft-end .ftx{font-size:13px;color:var(--k2);line-height:2.2}.ft-end .fs{font-family:'Playfair Display',serif;font-size:11px;color:var(--r);font-style:italic;letter-spacing:3px;margin-top:4px}
+@keyframes sw{0%,100%{rotate:-1.5deg}50%{rotate:1.5deg}}
+.confetti-piece{position:fixed;z-index:100001;pointer-events:none;animation:confettiFall linear forwards}
+@keyframes confettiFall{0%{transform:translateY(0)rotate(0deg);opacity:1}100%{transform:translateY(105vh)rotate(720deg);opacity:0}}
+.heart-float{position:fixed;z-index:100001;pointer-events:none;font-size:22px;animation:heartRise 3.5s ease-out forwards}
+@keyframes heartRise{0%{transform:translateY(0)scale(0)rotate(0deg);opacity:1}40%{opacity:1}100%{transform:translateY(-350px)scale(1.6)rotate(30deg);opacity:0}}
+#particleBg{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.particle{position:absolute;border-radius:50%;animation:floatP 14s ease-in-out infinite;opacity:0}
+.particle.on{opacity:.12}
+@keyframes floatP{0%,100%{transform:translate(0,0)scale(1)}25%{transform:translate(40px,-25px)scale(1.4)}50%{transform:translate(-20px,-55px)scale(.7)}75%{transform:translate(25px,-80px)scale(1.2)}}
+#paperPlane{position:fixed;bottom:80px;right:-60px;font-size:28px;z-index:300;cursor:pointer;opacity:0;transition:opacity .5s,right .4s;pointer-events:none}
+#paperPlane.visible{opacity:.65;right:24px;pointer-events:auto}
+#paperPlane.visible:hover{opacity:1;transform:scale(1.2)rotate(-8deg)}
+#paperPlane.fly{animation:planeFly 3.2s cubic-bezier(.2,.8,.3,1) forwards;pointer-events:none!important}
+@keyframes planeFly{0%{transform:translate(0,0)rotate(0deg);opacity:1}15%{transform:translate(-100px,-60px)rotate(-12deg)}35%{transform:translate(-280px,-40px)rotate(-8deg)}55%{transform:translate(-480px,-100px)rotate(6deg)}75%{transform:translate(-700px,-30px)rotate(-3deg);opacity:.6}100%{transform:translate(-1200px,-90px)rotate(12deg);opacity:0}}
+.plane-trail{position:fixed;pointer-events:none;z-index:299;font-size:10px;animation:trailFade 3s ease-out forwards;white-space:nowrap}
+@keyframes trailFade{0%{opacity:0}15%{opacity:.7}70%{opacity:.25}100%{opacity:0}}
+#receipt{max-width:380px;margin:0 auto;padding:30px 24px 22px;background:linear-gradient(180deg,rgba(255,255,255,.65),rgba(255,255,255,.45),rgba(255,255,255,.3));border:1px solid rgba(0,0,0,.04);border-radius:6px;font-family:'Ma Shan Zheng','Noto Serif SC',cursive;position:relative;box-shadow:0 4px 20px rgba(61,42,26,.03)}
+#receipt::before{content:'';position:absolute;top:0;left:8px;right:8px;height:100%;border-left:1px dashed rgba(196,160,96,.15);border-right:1px dashed rgba(196,160,96,.15);pointer-events:none;border-radius:6px}
+#receipt .r-head{text-align:center;border-bottom:1px dashed rgba(196,160,96,.2);padding-bottom:10px;margin-bottom:14px}
+#receipt .r-head .r-title{font-size:20px;color:var(--k);letter-spacing:4px}
+#receipt .r-head .r-date{font-size:10px;color:var(--k3);margin-top:2px}
+#receipt .r-item{display:flex;justify-content:space-between;padding:5px 0;font-size:14px;color:var(--k2);letter-spacing:2px}
+#receipt .r-total{border-top:1px dashed rgba(196,160,96,.2);margin-top:8px;padding-top:10px;font-size:16px;font-weight:700;color:var(--r);display:flex;justify-content:space-between}
+#receipt .r-footer{text-align:center;font-size:11px;color:var(--k3);margin-top:12px;letter-spacing:3px;line-height:2}
+.r-hidden{opacity:0;transform:translateY(6px);transition:all .35s ease-out}
+.r-print{opacity:1!important;transform:translateY(0)!important}
+#receiptWrap{position:relative}
+.r-scratch-wrap{position:relative;display:inline-block}
+.r-scratch-canvas{position:absolute;top:-4px;left:-8px;right:-8px;bottom:-4px;cursor:pointer;border-radius:6px;z-index:2}
+.r-scratch-hint{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);font-size:10px;color:#c4a060;pointer-events:none;z-index:3;animation:pu 1.5s ease-in-out infinite}
+.r-scratch-val{position:relative;z-index:1}
+.r-stamp-area{text-align:center;margin-top:10px;padding:8px;font-size:11px;color:var(--k3);cursor:pointer;border:1px dashed rgba(196,160,96,.25);border-radius:8px;transition:all .3s;letter-spacing:2px;user-select:none}
+.r-stamp-area:hover{border-color:rgba(196,160,96,.5);color:var(--k2);background:rgba(196,160,96,.04)}
+.r-stamp-area.stamped{opacity:.4;pointer-events:none;font-size:10px}
+.r-stamp{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%)rotate(-18deg)scale(0);font-family:'Ma Shan Zheng','KaiTi',cursive;font-size:clamp(18px,3.5vw,26px);color:rgba(201,59,50,.7);border:3px solid rgba(201,59,50,.55);border-radius:50%;padding:8px 16px;pointer-events:none;z-index:5;white-space:nowrap;transition:all .5s cubic-bezier(.34,1.56,.64,1);text-shadow:1px 1px 0 rgba(201,59,50,.15)}
+.r-stamp.show{transform:translate(-50%,-50%)rotate(-18deg)scale(1)}
+.r-body{position:relative}
+.snack-shelf{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.snack-item{position:relative;text-align:center;padding:18px 8px 14px;border-radius:14px;background:linear-gradient(160deg,rgba(255,255,255,.5),rgba(255,255,255,.22));cursor:pointer;transition:all .4s cubic-bezier(.22,.61,.36,1);box-shadow:0 3px 12px rgba(61,42,26,.015)}
+.snack-item:hover{transform:translateY(-8px)scale(1.04);box-shadow:0 18px 40px rgba(61,42,26,.08)}
+.snack-item .snack-emoji{display:block;font-size:32px;margin-bottom:4px;transition:transform .3s}
+.snack-item:hover .snack-emoji{transform:scale(1.2)rotate(-5deg)}
+.snack-item .snack-name{font-size:11px;color:var(--k2);font-weight:500;letter-spacing:1px}
+@media(max-width:700px){.snack-shelf{grid-template-columns:repeat(3,1fr);gap:8px}.snack-item{padding:14px 6px 10px}.snack-item .snack-emoji{font-size:26px}}
+</style></head><body>
+<button id="mu" onclick="toggleMusic()">🎵</button>
+<div id="particleBg"></div>
+<div id="paperPlane" title="发送秘密讯息 💌">✈️</div>
+<div id="cover"><div class="ci">💝</div><div class="ct">致我亲爱的小朋友</div><div class="cs">轻 触 开 启 · 2026 六 一</div></div>
+<div id="scene">
+<div class="s"><div class="mw"><div style="text-align:center;padding:40px 0 20px"><div rv style="font-size:9px;letter-spacing:6px;color:var(--r);margin-bottom:6px">✦ 2 0 2 6 · 六 · 一 ✦</div><h1 rv style="font-size:clamp(24px,4vw,34px)">致我亲爱的<em style="color:var(--r)">小朋友</em></h1><p rv style="font-size:12px;color:var(--k2);margin-top:6px;line-height:2">即使全世界都在催你长大，<br>在我这里——你永远可以做那个<br><span class="hl">为一颗糖开心一整天的小孩。</span></p></div></div></div>
+<div class="s"><div class="mw"><div class="or">~ ✿ ~</div><div rv style="text-align:center"><div class="lb">🔊 你 听</div><h2>童年里那些<em>声音</em></h2><div class="sb">点一下，听见小时候</div></div><div class="snds" rv><button class="snd" onclick="playS('bell')"><span class="se">🔔</span>上课铃</button><button class="snd" onclick="playS('game')"><span class="se">🎮</span>游戏结束</button><button class="snd" onclick="playS('tv')"><span class="se">📺</span>电视雪花</button><button class="snd" onclick="playS('bubble')"><span class="se">🫧</span>吹泡泡</button><button class="snd" onclick="playS('boing')"><span class="se">✏️</span>写字声</button></div>
+<div class="or">~ ✿ ~</div><div rv style="text-align:center"><div class="lb">🌌 星 河 轨 道</div><h2>行星之间，穿越<em>时光</em></h2></div><div id="timeDial" rv></div></div></div>
+<div class="s"><div class="mw"><div class="or">~ ✿ ~</div><div rv style="text-align:center"><div class="lb">🎞️ 记 忆 胶 卷</div><h2>按下<em>快门</em>的那些年</h2></div><div class="fan" rv><div class="fn"><span class="fi">🏪</span><div class="ft">放学后的小卖部</div><div class="fx">五毛钱的辣条，一块钱的冰棍——攥在手心的硬币被汗水浸湿。</div></div><div class="fn"><span class="fi">📺</span><div class="ft">六点钟的动画片</div><div class="fx">书包一扔就冲向电视机，片头曲比课文背得还熟。</div></div><div class="fn"><span class="fi">🪁</span><div class="ft">没有手机的日子</div><div class="fx">弹珠、卡片、捉迷藏——快乐只需要一声响彻巷子的「出来玩」。</div></div><div class="fn"><span class="fi">🍦</span><div class="ft">夏天的冰棍车</div><div class="fx">叮叮当当的铃声由远及近，攥着五毛钱追出去——咬一口夏天就化了。</div></div><div class="fn"><span class="fi">🌧️</span><div class="ft">雨天的被窝</div><div class="fx">窗外淅淅沥沥，你缩在被子里边吃零食边看《还珠格格》重播。</div></div></div><div class="or">~ ✿ ~</div><div rv style="text-align:center"><div class="lb">你 还 记 得 吗</div><h2>闪闪发光的<em>瞬间</em></h2></div><div class="g3"><div class="ill-card r" rv><span class="ic">🏪</span><div class="ct">放学后的小卖部</div><div class="cx">五毛钱的辣条一块钱的冰棍。攥在手心的硬币被汗水浸湿——那是我们对「富有」最初的理解。</div></div><div class="ill-card g" rv><span class="ic">📺</span><div class="ct">六点动画片</div><div class="cx">书包一扔就冲向电视机，片头曲比课文背得还熟。那时候时间很慢，慢到一集可以回味一整天。</div></div><div class="ill-card s" rv><span class="ic">🪁</span><div class="ct">没有Wi-Fi的日子</div><div class="cx">弹珠卡片捉迷藏。快乐不需要信号，只需要一声响彻巷子的「出来玩啊」。</div></div></div></div></div>
+<div class="s"><div class="mw"><div class="or">~ ✿ ~</div><div rv style="text-align:center"><div class="lb">后 来 我 们</div><h2>长大这件<em>事</em></h2></div><div class="c2" rv><div class="qt"><div class="qm">&ldquo;</div><div class="qx">我们有了工资卡但不再有五毛钱的快乐。有了朋友圈但少了喊一声就冲下楼的朋友。</div></div><div class="qt"><div class="qm">&rdquo;</div><div class="qx">但没关系。那个看动画片的小孩那个放学狂奔的小孩——一直都在你心里，<strong style="color:var(--r)">从来没有离开过。</strong></div></div></div><div class="or">~ ✿ ~</div><div rv style="text-align:center"><div class="lb">💌 一 封 手 写 信</div><h2>来自<em>你</em>的六一祝福</h2></div><div id="childLetter" rv><p>哇，这是谁家的小可爱哇！不管你是欧尼酱还是欧内酱，六一儿童节快乐呀！</p><p>你知道吗儿童节不只是给小孩过的哟。它真正的意义是——即使你渐渐成为了成熟的大人，但还是某一个人的小朋友呀。</p><p>不管你是几岁的宝宝都要一直可爱做快乐的崽！不要让生活磨灭了你的童心，要有勇敢做梦的勇气哟。</p><p>祝你成长为更厉害的大人和更可爱的小孩嘻嘻。</p><div class="by">不管几岁快乐万岁 ✨<br>— 你的朋友</div></div></div></div>
+<div class="s"><div class="mw"><div class="or">~ ✿ ~</div><div rv style="text-align:center"><div class="lb">写 给 你 的 话</div><h2>四张<em>小纸条</em></h2></div><div class="strip" rv><div class="msg"><div class="mt">你是某人的小朋友</div><div class="mx">别的小孩盼着长大。你不一样——在某个人的世界里，你永远是可以耍赖、撒娇、不用讲道理的那个。</div></div><div class="msg"><div class="mt">保持可爱不用学</div><div class="mx">下雨天踩水坑、拆快递比谁都兴奋、看到狗就走不动路。这些事你一直在做。所以你不会变老。</div></div><div class="msg"><div class="mt">你已经很厉害了</div><div class="mx">小时候画过的那些未来，有些走丢了，有些还在路上。但你现在这个样子——已经超过小时候所有想象了。</div></div><div class="msg"><div class="mt">做你自己就够了</div><div class="mx">不用活成别人期待的样子。你已经是最好的你了——偶尔脆弱、时常可爱、永远值得被爱。</div></div></div>
+<div class="or">~ ✿ ~</div><div rv style="text-align:center"><div class="lb">🍭 童 年 小 卖 部</div><h2>那些年我们吃过的<em>零食</em></h2><div class="sb">点点看，唤醒味觉记忆</div></div><div class="snack-shelf" rv><div class="snack-item" onclick="snackPop(this,'大大泡泡糖')"><span class="snack-emoji">🫧</span><span class="snack-name">大大泡泡糖</span></div><div class="snack-item" onclick="snackPop(this,'辣条')"><span class="snack-emoji">🌶️</span><span class="snack-name">辣条</span></div><div class="snack-item" onclick="snackPop(this,'小浣熊干脆面')"><span class="snack-emoji">🍜</span><span class="snack-name">小浣熊干脆面</span></div><div class="snack-item" onclick="snackPop(this,'AD钙奶')"><span class="snack-emoji">🥛</span><span class="snack-name">AD钙奶</span></div><div class="snack-item" onclick="snackPop(this,'大白兔奶糖')"><span class="snack-emoji">🐰</span><span class="snack-name">大白兔奶糖</span></div><div class="snack-item" onclick="snackPop(this,'麦丽素')"><span class="snack-emoji">🍫</span><span class="snack-name">麦丽素</span></div><div class="snack-item" onclick="snackPop(this,'咪咪虾条')"><span class="snack-emoji">🦐</span><span class="snack-name">咪咪虾条</span></div><div class="snack-item" onclick="snackPop(this,'跳跳糖')"><span class="snack-emoji">💥</span><span class="snack-name">跳跳糖</span></div><div class="snack-item" onclick="snackPop(this,'绿舌头冰棍')"><span class="snack-emoji">👅</span><span class="snack-name">绿舌头冰棍</span></div><div class="snack-item" onclick="snackPop(this,'旺旺碎冰冰')"><span class="snack-emoji">🧊</span><span class="snack-name">旺旺碎冰冰</span></div></div>
+<div class="or">~ ✿ ~</div><div rv style="text-align:center"><div class="lb">🌠 流 星 许 愿</div><h2>抓住坠落的<em>星星</em></h2><div class="sb">点击流星收集愿望，集满后会弹出祝福</div></div><div id="starZone" rv><div class="star-score" id="starScore">0</div><div class="star-hint">✨ 抓住流星</div><div class="star-collected" id="starCollected"></div><div class="star-hint-bottom" id="starHintBtm">点击坠落的星星收集愿望</div></div></div></div>
+<div class="s"><div class="mw"><div class="or">~ ✿ ~</div><div rv style="text-align:center"><div class="lb">🌬️ 愿 望 实 现</div><h2>吹散星愿<em>让它实现</em></h2><div class="sb" id="dandeSub">收集流星愿望后点击蒲公英将它们吹向宇宙</div></div><div id="dandeBtn" rv onclick="showDande()"><div class="dande-hint">收集星愿后来这里让它们实现</div><svg width="100" height="140" viewBox="0 0 100 140"><line x1="50" y1="50" x2="50" y2="135" stroke="#8baf95" stroke-width="2.2" stroke-linecap="round"/><path d="M50 115 Q38 108 32 118" fill="none" stroke="#8baf95" stroke-width="1.8" stroke-linecap="round"/><circle cx="50" cy="42" r="14" fill="none" stroke="rgba(201,123,132,.12)" stroke-width="1"/><g opacity=".65"><line x1="50" y1="42" x2="50" y2="8" stroke="#9b8a75" stroke-width=".7"/><line x1="50" y1="42" x2="68" y2="12" stroke="#9b8a75" stroke-width=".7"/><line x1="50" y1="42" x2="82" y2="24" stroke="#9b8a75" stroke-width=".7"/><line x1="50" y1="42" x2="88" y2="42" stroke="#9b8a75" stroke-width=".7"/><line x1="50" y1="42" x2="82" y2="60" stroke="#9b8a75" stroke-width=".7"/><line x1="50" y1="42" x2="68" y2="72" stroke="#9b8a75" stroke-width=".7"/><line x1="50" y1="42" x2="50" y2="76" stroke="#9b8a75" stroke-width=".7"/><line x1="50" y1="42" x2="32" y2="72" stroke="#9b8a75" stroke-width=".7"/><line x1="50" y1="42" x2="18" y2="60" stroke="#9b8a75" stroke-width=".7"/><line x1="50" y1="42" x2="12" y2="42" stroke="#9b8a75" stroke-width=".7"/><line x1="50" y1="42" x2="18" y2="24" stroke="#9b8a75" stroke-width=".7"/><line x1="50" y1="42" x2="32" y2="12" stroke="#9b8a75" stroke-width=".7"/></g><g opacity=".4"><circle cx="50" cy="8" r="2.2" fill="#e8d8c0"/><circle cx="68" cy="12" r="2.2" fill="#e8d8c0"/><circle cx="82" cy="24" r="2.2" fill="#e8d8c0"/><circle cx="88" cy="42" r="2.2" fill="#e8d8c0"/><circle cx="82" cy="60" r="2.2" fill="#e8d8c0"/><circle cx="68" cy="72" r="2.2" fill="#e8d8c0"/><circle cx="50" cy="76" r="2.2" fill="#e8d8c0"/><circle cx="32" cy="72" r="2.2" fill="#e8d8c0"/><circle cx="18" cy="60" r="2.2" fill="#e8d8c0"/><circle cx="12" cy="42" r="2.2" fill="#e8d8c0"/><circle cx="18" cy="24" r="2.2" fill="#e8d8c0"/><circle cx="32" cy="12" r="2.2" fill="#e8d8c0"/></g></svg><div class="dande-hint">收集星愿后来这里让它们实现</div></div></div></div>
+<div class="s"><div class="mw"><div class="or">~ ✿ ~</div><div class="ft-end" rv><div class="fe">🌸</div><p class="ftx">你永远是我心里那个<br>会为一颗糖开心一整天的小朋友。</p><p class="fs">— 你的朋友 · 2026 儿童节 —</p></div></div></div></div>
+<div class="s"><div class="mw"><div class="or">~ ✿ ~</div><div rv style="text-align:center"><div class="lb">🧾 友 谊 小 票</div><h2>我们的<em>友情账单</em></h2><div class="sb">滚动到这里自动打印 · 戳个章 · 刮开看看</div></div><div id="receiptWrap" rv><div id="receipt"><div class="r-head"><div class="r-title">💝 友情便利店</div><div class="r-date">2026年6月1日 · 儿童节特供</div></div><div class="r-body"><div class="r-item r-hidden"><span>半夜回的消息</span><span>× 很多很多</span></div><div class="r-item r-hidden"><span>一起笑到岔气</span><span>× 记不清了</span></div><div class="r-item r-hidden"><span>替你兜住的底</span><span>× 无限续杯</span></div><div class="r-item r-hidden"><span>攒下的糗事和秘密</span><span>× 一箩筐</span></div><div class="r-item r-hidden"><span>嘴上不说但心里有</span><span>× 满满的</span></div></div><div class="r-total r-hidden"><span>总计</span><span class="r-scratch-wrap"><span id="scratchVal" class="r-scratch-val">无价友情 💎</span><canvas id="scratchCanvas" class="r-scratch-canvas"></canvas><span class="r-scratch-hint">👆 刮开这里</span></span></div><div id="stampArea" class="r-stamp-area">👆 戳个章 ✋</div><div id="stampImg" class="r-stamp"></div><div class="r-footer r-hidden">此票永久有效 · 概不退换<br>愿你的童心永远不会过期 ✨</div></div></div></div></div>
+<div id="rewardOverlay" onclick="closeReward(event)"><div id="rewardCard" onclick="event.stopPropagation()"><div class="rw-icon">🎉</div><div class="rw-title">愿 望 成 真</div><div class="rw-bless" id="rwBless"></div><div class="rw-fortune" id="rwFortune"></div><button class="rw-close" onclick="closeReward()">收下祝福 💝</button><span class="rw-link" onclick="closeReward();setTimeout(function(){document.getElementById('dandeBtn').scrollIntoView({behavior:'smooth',block:'center'})},400)">🌬️ 去吹蒲公英 →</span></div></div>
+<div id="dandeOverlay" onclick="closeDande()"></div>
+<script src="app.js"></script>
+</body></html>
